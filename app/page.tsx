@@ -9,6 +9,7 @@ export default async function Home() {
   if (user) {
     redirect('/vote')
   } else {
-    redirect('/auth/login')
+     /*redirect('/auth/login')*/
+     redirect('/vote')
   }
 }
