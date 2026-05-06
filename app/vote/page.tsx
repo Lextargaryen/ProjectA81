@@ -18,7 +18,7 @@ export default async function VotePage() {
   const { data: { user } } = await supabase.auth.getUser()
   
   if (!user) {
-    redirect('/auth/login')
+    redirect('/vote')
   }
 
   // Fetch candidates
